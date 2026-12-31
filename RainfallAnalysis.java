@@ -101,7 +101,7 @@ public class RainfallAnalysis {
             long[] prefix, int left, int right) {
 
         if (prefix == null || prefix.length <= 1) {
-            return 0L;
+        throw new IllegalArgumentException("No rainfall data");
         }
 
         int n = prefix.length - 1;
